@@ -1,0 +1,44 @@
+<!-- ============================================================ -->
+<!-- Machinery Page Header                                         -->
+<!-- Eyebrow label, headline and lead text                        -->
+<!-- ============================================================ -->
+<section class="section page-heading">
+  <p class="eyebrow">OUR MACHINERY</p>
+  <h1>Technology in motion.</h1>
+  <p class="lead">An automatic silk reeling setup designed to support efficient production.</p>
+
+  <!-- ============================================================ -->
+  <!-- Machinery Grid                                               -->
+  <!-- Machine image placeholder on the left, equipment highlights -->
+  <!-- card on the right rendered via @for control flow            -->
+  <!-- ============================================================ -->
+  <div class="machinery-grid">
+    <!-- Machine image placeholder — replace with actual machine photograph -->
+    <div class="image-card machine-image">
+      <span class="image-label">IMAGE</span>
+      <div>
+        <strong>AUTOMATIC SILK REELING MACHINE</strong>
+        <small>Primary machinery photograph</small>
+      </div>
+    </div>
+
+    <!-- Equipment highlights card -->
+    <article class="equipment-card">
+      <p class="eyebrow">EQUIPMENT HIGHLIGHTS</p>
+      @for (item of highlights; track item.number) {
+        <div class="equipment-row">
+          <b>{{ item.number }}</b>
+          <div>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.text }}</p>
+          </div>
+        </div>
+      }
+    </article>
+  </div>
+
+  <!-- Note reminding to replace all image placeholders -->
+  <p class="image-note">
+    Replace all image placeholders with actual machine, workspace and team photographs.
+  </p>
+</section>

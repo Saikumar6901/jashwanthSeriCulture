@@ -1,0 +1,43 @@
+<!-- ============================================================ -->
+<!-- About Top Section                                             -->
+<!-- Brand story copy alongside a production unit image           -->
+<!-- ============================================================ -->
+<section class="section about-top">
+  <div class="page-copy">
+    <p class="eyebrow">ABOUT JASHWANTH</p>
+    <h1>Rooted in silk.</h1>
+    <h2 class="gold-heading">Driven by better technology.</h2>
+    <p class="lead">
+      We are a sericulture and silk production unit focused on careful processing,
+      dependable quality and long-term relationships with our customers.
+    </p>
+    <!-- CTA linking to the Contact page -->
+    <a class="button" routerLink="/contact">Talk to Us</a>
+  </div>
+
+  <!-- Production unit image placeholder — replace with a real photograph -->
+  <div class="image-card wide">
+    <span class="image-label">IMAGE</span>
+    <div>
+      <strong>OUR PRODUCTION UNIT</strong>
+      <small>Replace with a real business photograph</small>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- Values Section                                               -->
+<!-- Three core value cards rendered via @for control flow        -->
+<!-- ============================================================ -->
+<section class="section values-section">
+  <p class="eyebrow">WHAT WE STAND FOR</p>
+  <div class="feature-grid">
+    @for (item of values; track item.number) {
+      <article class="info-card large">
+        <b>{{ item.number }}</b>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </article>
+    }
+  </div>
+</section>

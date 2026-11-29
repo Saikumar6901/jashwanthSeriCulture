@@ -1,0 +1,46 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" routerLink="/" (click)="closeMenu()" aria-label="Jashwanth silk extraction home">
+      <img src="/favicon.png" alt="Jashwanth Silk Extraction logo" class="brand-logo" />
+      <div class="brand-text">
+        <strong>JASHWANTH</strong>
+        <span>SILK EXTRACTION</span>
+      </div>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" [attr.aria-expanded]="menuOpen()" (click)="menuOpen.set(!menuOpen())">
+      <span></span><span></span><span></span>
+    </button>
+    <nav [class.open]="menuOpen()" aria-label="Primary navigation">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMenu()">Home</a>
+      <a routerLink="/about" routerLinkActive="active" (click)="closeMenu()">About</a>
+      <a routerLink="/products" routerLinkActive="active" (click)="closeMenu()">Products</a>
+      <a routerLink="/process" routerLinkActive="active" (click)="closeMenu()">Process</a>
+      <a routerLink="/machinery" routerLinkActive="active" (click)="closeMenu()">Machinery</a>
+      <a routerLink="/gallery" routerLinkActive="active" (click)="closeMenu()">Gallery</a>
+      <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">Contact</a>
+    </nav>
+    <a class="button call-header" href="tel:+919100306116">Call Now</a>
+  </div>
+</header>
+
+<main><router-outlet /></main>
+
+<footer>
+  <div class="footer-inner">
+    <a class="footer-brand" routerLink="/">
+      <strong>JASHWANTH SILK EXTRACTION</strong>
+      <span>Tradition in every thread. Precision in every process.</span>
+    </a>
+    <div class="footer-column">
+      <b>EXPLORE</b>
+      <div class="footer-links">
+        <a routerLink="/about">About</a><a routerLink="/products">Products</a>
+        <a routerLink="/process">Process</a><a routerLink="/gallery">Gallery</a>
+      </div>
+    </div>
+    <div class="footer-column">
+      <b>GET IN TOUCH</b>
+      <a href="tel:+919100306116">+91 91003 06116</a>
+    </div>
+  </div>
+</footer>

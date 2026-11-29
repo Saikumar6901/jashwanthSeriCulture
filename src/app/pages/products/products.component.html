@@ -1,0 +1,44 @@
+<!-- ============================================================ -->
+<!-- Products Page Header                                          -->
+<!-- Eyebrow label, headline and lead text                        -->
+<!-- ============================================================ -->
+<section class="section page-heading">
+  <p class="eyebrow">PRODUCTS &amp; PRICING</p>
+  <h1>Made for makers.</h1>
+  <p class="lead">Quality materials for your next creation.</p>
+
+  <!-- ============================================================ -->
+  <!-- Product Grid                                                 -->
+  <!-- Each product card has an image placeholder, name,           -->
+  <!-- description, contact link and WhatsApp enquiry button       -->
+  <!-- ============================================================ -->
+  <div class="product-grid">
+    @for (product of products; track product.name) {
+      <article class="product-card">
+        <!-- Image placeholder — replace with actual product photograph -->
+        <div class="image-card product-image">
+          <span class="image-label">IMAGE</span>
+          <div>
+            <strong>{{ product.name }}</strong>
+            <small>PRODUCT IMAGE PLACEHOLDER</small>
+          </div>
+        </div>
+
+        <!-- Product details and action links -->
+        <div class="product-copy">
+          <h2>{{ product.name }}</h2>
+          <p>{{ product.description }}</p>
+          <a routerLink="/contact">Contact for price</a>
+          <!-- WhatsApp enquiry link — URL generated dynamically -->
+          <a class="enquire" [href]="whatsapp(product.name)" target="_blank" rel="noopener">ENQUIRE</a>
+        </div>
+      </article>
+    }
+  </div>
+
+  <!-- Pricing disclaimer and quote CTA -->
+  <div class="product-note">
+    <p>Prices may vary by quality, quantity and market conditions.</p>
+    <a class="button" routerLink="/contact">Request a Quote</a>
+  </div>
+</section>

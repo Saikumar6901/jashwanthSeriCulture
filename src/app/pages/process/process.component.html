@@ -1,0 +1,51 @@
+<!-- ============================================================ -->
+<!-- Process Page Header                                           -->
+<!-- Eyebrow label, headline and lead text                        -->
+<!-- ============================================================ -->
+<section class="section page-heading">
+  <p class="eyebrow">OUR PROCESS</p>
+  <h1>Every stage matters.</h1>
+  <p class="lead">Careful handling and process control help deliver consistent output.</p>
+
+  <!-- ============================================================ -->
+  <!-- Process Steps Grid                                           -->
+  <!-- Steps rendered with arrow separators between them.          -->
+  <!-- $last is used to suppress the arrow after the final step    -->
+  <!-- ============================================================ -->
+  <div class="process-grid">
+    @for (step of steps; track step.number; let last = $last) {
+      <article class="process-card">
+        <b>{{ step.number }}</b>
+        <h3>{{ step.title }}</h3>
+        <p>{{ step.text }}</p>
+      </article>
+      <!-- Arrow separator — hidden after the last step -->
+      @if (!last) {
+        <span class="arrow">→</span>
+      }
+    }
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- Split Detail Section                                         -->
+  <!-- Process image placeholder alongside a supporting paragraph  -->
+  <!-- ============================================================ -->
+  <div class="split-detail">
+    <!-- Image placeholder — replace with actual production photograph -->
+    <div class="image-card process-image">
+      <span class="image-label">IMAGE</span>
+      <div>
+        <strong>PROCESS PHOTOGRAPH</strong>
+        <small>Replace with actual production image</small>
+      </div>
+    </div>
+
+    <div>
+      <h2>A modern setup, guided by experience.</h2>
+      <p class="lead">
+        Our automatic reeling equipment supports a more streamlined production workflow
+        while our team focuses on quality at every step.
+      </p>
+    </div>
+  </div>
+</section>

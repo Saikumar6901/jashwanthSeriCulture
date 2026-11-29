@@ -1,0 +1,13 @@
+/* ------------------------------------------------------------------ */
+/* HomeComponent styles                                               */
+/* ------------------------------------------------------------------ */
+
+/*
+  The host element <app-home> is a block wrapper that sits between
+  <main> and the page sections. Setting display:contents makes the
+  host transparent to the layout so .home-hero and .home-intro
+  behave exactly as they did when the template was inline.
+*/
+:host {
+  display: contents;
+}

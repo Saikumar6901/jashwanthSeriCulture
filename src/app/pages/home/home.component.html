@@ -1,0 +1,55 @@
+<!-- ============================================================ -->
+<!-- Hero Section                                                  -->
+<!-- Full-width banner with headline, lead text and CTA buttons   -->
+<!-- ============================================================ -->
+<section class="section home-hero">
+  <div class="hero-copy">
+    <p class="eyebrow">MODERN SERICULTURE • QUALITY SILK</p>
+    <h1>From cocoon to beautiful<br /><span>silk thread.</span></h1>
+    <p class="lead">
+      Quality silk production powered by care, craft and modern automatic reeling technology.
+    </p>
+    <!-- CTA buttons linking to Products and Contact pages -->
+    <div class="actions">
+      <a class="button" routerLink="/products">Explore Products</a>
+      <a class="button outline" routerLink="/contact">Contact Us</a>
+    </div>
+  </div>
+
+  <!-- Hero image placeholder — replace with actual machine photograph -->
+  <div class="hero-art">
+    <div class="image-card wide">
+      <span class="image-label">IMAGE</span>
+      <div>
+        <strong>AUTOMATIC REELING</strong>
+        <small>Replace with your machine photograph</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- Intro / Features Section                                      -->
+<!-- Short brand statement followed by 3 feature highlight cards  -->
+<!-- ============================================================ -->
+<section class="home-intro section">
+  <div>
+    <p class="eyebrow">THE ART OF SILK, REFINED BY TECHNOLOGY</p>
+    <h2>A thoughtful approach to every thread.</h2>
+    <p class="lead">
+      We combine skilled handling with modern machinery to create consistent silk output
+      for businesses and textile partners.
+    </p>
+  </div>
+
+  <!-- Feature cards rendered via @for control flow -->
+  <div class="feature-grid compact">
+    @for (item of features; track item.number) {
+      <article class="info-card">
+        <b>{{ item.number }}</b>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </article>
+    }
+  </div>
+</section>

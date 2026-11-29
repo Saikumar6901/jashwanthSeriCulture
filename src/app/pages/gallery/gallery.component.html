@@ -1,0 +1,26 @@
+<!-- ============================================================ -->
+<!-- Gallery Page Header                                           -->
+<!-- Eyebrow label, headline and lead text                        -->
+<!-- ============================================================ -->
+<section class="section page-heading">
+  <p class="eyebrow">GALLERY</p>
+  <h1>Inside our silk unit.</h1>
+  <p class="lead">Explore moments from our workspace and manufacturing process.</p>
+
+  <!-- ============================================================ -->
+  <!-- Gallery Grid                                                 -->
+  <!-- Image placeholder cards rendered via @for control flow.     -->
+  <!-- Replace each placeholder with an actual photograph          -->
+  <!-- ============================================================ -->
+  <div class="gallery-grid">
+    @for (item of galleryItems; track item) {
+      <figure class="image-card gallery-card">
+        <span class="image-label">IMAGE</span>
+        <figcaption>
+          <strong>{{ item }}</strong>
+          <small>ADD PHOTO</small>
+        </figcaption>
+      </figure>
+    }
+  </div>
+</section>
